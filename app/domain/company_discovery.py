@@ -113,7 +113,7 @@ class DiscoveryPolicy:
     max_concurrent_searches: int = 4
     search_cache_ttl_seconds: int = 6 * 3600
     resolution_cache_ttl_seconds: int = 7 * 24 * 3600
-    deadline_seconds: float = 90.0
+    deadline_seconds: float = 150.0
     # Candidates read and proven per run: each costs a board scan, and a
     # name search plus site pages when the board does not name its owner.
     max_candidates_to_prove: int = 24
